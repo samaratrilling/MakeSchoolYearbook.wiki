@@ -5,7 +5,7 @@ Purpose: let everyone see download links for everyone else's apps, post memories
 
 **People view controller:** table view with all the students' profile pictures, names and app download links
 
-**Profile view controller:** single non-scrollable view with student profile picture, name, app download link, age (optional), school (optional), etc.
+**Profile view controller:** single non-scrollable view with student profile picture, name, app download link, age (optional), school (optional), etc. [Profile is editable; students will enter their app download link after Demo Day -- assuming the apps will be shipped but not necessarily "published"/approved upon Demo Day.]
 
 **Posts view controller:** collection view with all same-size (square) posts. todo: get a good cocoapod for dealing with collection views.
 
