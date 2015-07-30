@@ -11,3 +11,6 @@ Purpose: let everyone see download links for everyone else's apps, post memories
 
 **Add new post view controller:** Two large screen-width buttons: Add photo or draw picture. If you click add photo, it opens a photo uploader, you choose a photo, and it puts it in a UIImageView with space for a caption beneath it. you can add a caption and click post, and it'll post it. If you click draw a picture, it gives you a blank snapchat-like screen with a done button that you can draw on with different colors. when you click done, it converts it to an image and posts it.
 
+
+FLOW:
+In AppDelegate, check if user is logged in. If not, give them "App View Controller" with a login button option button. If so, give them "People View Controller"
